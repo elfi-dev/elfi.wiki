@@ -19,6 +19,11 @@ async_wait
 - develop the ability to add asynchronous .compute() calls to dask if necessary, use BOLFI as an example implementation
 - RP: Jarno
 
+bolfi
+----------
+- have a working version of the Bolfi inference algorithm
+- RP: Antti
+
 test_fw
 -------
 - develop initial test framework
