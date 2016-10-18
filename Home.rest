@@ -7,6 +7,8 @@ Each feature branch should have:
 - person responsible for managing the feature
 Discuss in Slack #abc before adding a new feature
 
+Feature development is tracked in https://github.com/HIIT/abcpy/projects
+
 output_persistence
 ------------------
 - develop the ability to persist generated data (eg. simulated data) to a database and retrieve it from there when appropriate
