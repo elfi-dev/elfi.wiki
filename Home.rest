@@ -14,16 +14,6 @@ output_persistence
 - develop the ability to persist generated data (eg. simulated data) to a database and retrieve it from there when appropriate
 - RP: Jarno, Antti
 
-async_wait
-----------
-- develop the ability to add asynchronous .compute() calls to dask if necessary, use BOLFI as an example implementation
-- RP: Jarno
-
-bolfi
-----------
-- have a working version of the Bolfi inference algorithm
-- RP: Antti
-
 test_fw
 -------
 - develop initial test framework
@@ -39,35 +29,10 @@ smc_abc
 - develop SMC ABC inference method
 - RP: Henri
 
-rejection_sampling
-------------------
-- develop rejection sampling ABC inference method
-- RP: Henri
-
-posterior_model
----------------
-- develop the basic abstract model for representing the posterior that .infer() method returns, with at least one concrete implementation
-- RP: Antti
-
-prior_model
------------
-- develop the basic abstract model for representing the prior that .infer() method uses, with at least one concrete implementation
-- RP: Henri
-
 reporting
 ---------
 - develop basic reporting functions for debugging the inference process and printing out the prior, ABC samples, (likelihood) and posterior
 - RP: Antti
-
-slurm
------
-- develop a way to practically execute jobs, defined as .py script files, distributed in a slurm environment with user-defined SBATCH parameters
-- RP: Antti
-
-scipy_dist
-----------
-- develop a way to use scipy distributions for nodes
-- RP: Henri
 
 node_change
 -----------
