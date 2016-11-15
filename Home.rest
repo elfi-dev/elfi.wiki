@@ -9,43 +9,6 @@ Discuss in Slack #abc before adding a new feature
 
 Feature development is tracked in https://github.com/HIIT/abcpy/projects
 
-output_persistence
-------------------
-- develop the ability to persist generated data (eg. simulated data) to a database and retrieve it from there when appropriate
-- RP: Jarno, Antti
-
-test_fw
--------
-- develop initial test framework
-- RP: Kusti
-
-documentation_fw
-----------------
-- develop initial documentation functionality
-- RP: Kusti
-
-smc_abc
--------
-- develop SMC ABC inference method
-- RP: Henri
-
-reporting
----------
-- develop basic reporting functions for debugging the inference process and printing out the prior, ABC samples, (likelihood) and posterior
-- RP: Antti
-
-node_change
------------
-- develop a way to change the class of node while at the same time keeping existing references valid
-- RP: Henri
-
-acq_api
--------
-- develop a intuitive user interface for composing acquisition functions for BO methods
-- RP: Kusti
-
-
-
 
 Development guidelines
 ======================
