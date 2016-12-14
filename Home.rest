@@ -1,7 +1,9 @@
-Getting support
-===============
+Getting help
+============
 
-Limited user-support may be asked from elfi-support.at.hiit.fi.
+The primary source of information is the documentation available at http://elfi.readthedocs.io/. Limited user-support may be asked from elfi-support.at.hiit.fi.
+
+If you find bugs or have other technical requests, please open an Issue.
 
 Feature branches
 ================
