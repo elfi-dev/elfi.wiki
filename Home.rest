@@ -51,3 +51,5 @@ Making a release
 - Wait until PR accepted by all core developers; make changes if needed
 - Add release version tag to main repo master branch
 - Publish new version to pypi
+
+For more details, please read the `CONTRIBUTING.rst <https://github.com/elfi-dev/elfi/blob/dev/CONTRIBUTING.rst>`_ file.
